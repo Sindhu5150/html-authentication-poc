@@ -1,3 +1,4 @@
+
 # HTML Authentication System POC
 
 This project is a simple HTML-based authentication system.
@@ -21,3 +22,5 @@ No CSS or JavaScript is used.
 1. Download the repository.
 2. Open login.html in a browser.
 3. Use the links to navigate between pages.
+
+# html-authentication-poc
