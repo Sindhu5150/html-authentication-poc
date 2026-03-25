@@ -1,26 +1,74 @@
+# Authentication System Styling
 
-# HTML Authentication System POC
+##  Project Description
+This project is a fully styled authentication system built using HTML, Bootstrap 5, and custom CSS.  
+It includes multiple pages such as login, registration, password recovery, and a dashboard with a clean and responsive UI.
 
-This project is a simple HTML-based authentication system.
+---
 
-## Pages Included
+##  Features
+- Responsive design (Mobile, Tablet, Desktop)
+- Bootstrap 5 integration
+- Modern card-based UI
+- Custom CSS styling (gradient background, hover effects)
+- Password visibility toggle
+- Clean and user-friendly interface
 
-1. login.html
-2. register.html
-3. forgot-password.html
-4. reset-password.html
-5. dashboard.html
+---
 
-## Description
+##  Pages Included
+- Login Page
+- Registration Page
+- Forgot Password Page
+- Reset Password Page
+- Dashboard Page
 
-This project demonstrates basic authentication page navigation using only HTML structure and anchor tag redirections.
+---
 
-No CSS or JavaScript is used.
+##  Technologies Used
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript (for password toggle)
 
-## How to Run
+---
 
-1. Download the repository.
-2. Open login.html in a browser.
-3. Use the links to navigate between pages.
+##  Screenshots
 
-# html-authentication-poc
+### Login Page
+![Login](screenshots/login.png)
+
+### Register Page
+![Register](screenshots/register.png)
+
+### Forgot Password
+![Forgot](screenshots/forgot.png)
+
+### Reset Password
+![Reset](screenshots/reset.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## Project Structure
+html-authentication-poc/
+│── index.html
+│── register.html
+│── forgot-password.html
+│── reset-password.html
+│── dashboard.html
+│── styles.css
+│── README.md
+│── screenshots/
+
+---
+
+## GitHub Repository
+(https://github.com/Sindhu5150/html-authentication-poc)
+
+---
+
+##  Conclusion
+This project demonstrates the implementation of a responsive and modern authentication UI using Bootstrap and custom styling.
